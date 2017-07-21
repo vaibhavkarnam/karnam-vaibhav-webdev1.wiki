@@ -13,17 +13,17 @@ Users
 4.Admin
 
 User Goals
-1. Registered User - Can search for movies, view details, plot, cast, crew, summary, trailers
-                   - comment on the movie
-                   - like or dislike the movie.
-                   - follow or unfollow users
-2. Critic - view movie details, summary
-          - review the movie
-          - follow or unfollow critics
+1. Registered User 1. Can search for movies, view details, plot, cast, crew, summary, trailers
+                   2. comment on the movie
+                   3. like or dislike the movie.
+                   4. follow or unfollow users
+2. Critic 1. view movie details, summary
+          2. review the movie
+          3. follow or unfollow critics
 3. Unregistered User - Can search for movies, view details, plot, cast, crew, summary, trailers
-4. Admin - Add or Remove user/critic
-         - add or remove comment
-         - add or remove review
+4. Admin 1. Add or Remove user/critic
+         2. add or remove comment
+         3. add or remove review
          
 User to User Relations
 Registered User
@@ -39,23 +39,23 @@ Admin
 2. Add or Remove Critics
 
 User to Domain Object Relations
-1. Registered User - search movies/ view details, plot, cast, summary
-                   - Comment on movies
-                   - Like/Unlike Movies
+1. Registered User 1. search movies/ view details, plot, cast, summary
+                   2. Comment on movies
+                   3. Like/Unlike Movies
 
-2. Critic          - search movies/ view details, plot, cast, summary
-                   - Review movies
-3. Unregistered User - search movies/ view details, plot, cast, summary
-4. Admin           - add/ remove comment
-                   - add/remove review
+2. Critic          1. search movies/ view details, plot, cast, summary
+                   2. Review movies
+3. Unregistered User 1. search movies/ view details, plot, cast, summary
+4. Admin           2. add/ remove comment
+                   3. add/remove review
 
 Domain Object to Domain Object Relations
-1. Movie - searched/viewed by users
-         - comment/ reviewed by users
+1. Movie 1. searched/viewed by users
+         2. comment/ reviewed by users
          
-2. User - search/view movies
-        - comment/ review movie
+2. User 1. search/view movies
+        2. comment/ review movie
 
-3. Review - liked/unliked by users
-          - written by critics
-          - viewed by users
+3. Review 1. liked/unliked by users
+          2. written by critics
+          3. viewed by users
