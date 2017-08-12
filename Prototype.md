@@ -1,0 +1,29 @@
+In the heroku link below click on project 
+
+https://karnam-vaibhav-webdev1.herokuapp.com/
+
+In the home page click on the login tab for login page and register tab for the register page.
+
+After logging in or registering you will be directed to the profile page.
+
+User to user relation:
+while logged in as alice, navigate to bob's profile and follow bob, then show in alice's profile that alice is following bob, and in bob's profile show that bob is followed by alice
+
+Testing user to user relations:
+
+On this page in the following tab click on find users to get the users registered. You can click on the user to be redirected to their respective profile page.
+
+In this page click on the follow button in the following tab to follow the user. 
+
+This user will then be listed on the following tab of your profile page and followers tab of the visited user's profile page.
+
+User to domain relation:
+while logged in as alice, search for a movie, navigate to a movie detail page, and like the movie, then show in alice's profile that alice liked a movie
+
+Testing user to domain relations:
+
+on the profile page in the movies tab, enter the movie you want to search. You will be redirected to the movies list page.
+
+Click on the movie name you want to view and you will be directed to the movie details page. Here click on the like button.
+
+This movie will be listed under liked movies tab of your profile page
