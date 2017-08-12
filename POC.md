@@ -1,6 +1,6 @@
 The proof of concept can be found at the following link
 
-https://karnam-vaibhav-webdev1.herokuapp.com/project/index.html
+https://karnam-vaibhav-webdev1.herokuapp.com/POC/index.html#!/
 
 Click on POC and it will load the search page which has the search bar.
 
