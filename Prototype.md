@@ -15,15 +15,16 @@ On this page in the following tab click on find users to get the users registere
 
 In this page click on the follow button in the following tab to follow the user. 
 
-This user will then be listed on the following tab of your profile page and followers tab of the visited user's profile page.
+This user will then be listed on the following tab of your profile page.
+
+Click on the listed user to visit the profile. The current user will be listed in followers tab of the visited user's profile page. 
 
 User to domain relation:
 while logged in as alice, search for a movie, navigate to a movie detail page, and like the movie, then show in alice's profile that alice liked a movie
 
 Testing user to domain relations:
 
-on the profile page in the movies tab, enter the movie you want to search. You will be redirected to the movies list page.
+on the profile page click on search movies button, enter the movie you want to search.
+Click on the movie name you want to view and you will be directed to the movie details page. Here, enter a review and press submit in the post review area
 
-Click on the movie name you want to view and you will be directed to the movie details page. Here click on the like button.
-
-This movie will be listed under liked movies tab of your profile page
+This review will be listed in the user profie under the review tab
