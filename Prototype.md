@@ -1,6 +1,6 @@
 In the heroku link below click on project 
 
-https://karnam-vaibhav-webdev1.herokuapp.com/
+https://karnam-vaibhav-webdev1.herokuapp.com/project/#!/
 
 In the home page click on the login tab for login page and register tab for the register page.
 
